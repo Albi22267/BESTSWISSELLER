@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="KODI_IM" />
+  <title>Swiss Fashion Shop</title>
+  <style>
+    body {
+      margin: 0;
+      background-image: url(https://i.postimg.cc/xj3DgfGF/Screenshot-2025-11-04-220835.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+    }
+
+    .fashion-shop {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    section.section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    section.section h2 {
+      width: 100%;
+      margin-bottom: 18px;
+      font-size: 22px;
+      color: #000000;
+      text-align: center;
+    }
+
+    .produkt {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(12, 15, 20, 0.06);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform .18s, box-shadow .18s, background-image .3s;
+      overflow: hidden;
+      width: 240px;
+    }
+
+    .produkt:hover {
+      transform: translateY(-6px);
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: #000000;
+    }
+
+    .produkt img {
+      width: 100%;
+      max-width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: #eef2ff;
+    }
+        footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      padding: 25px 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+      z-index: 100;
+    }
+
+    .tiktok-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .tiktok-link:hover {
+      color: #69C9D0;
+      transform: scale(1.05);
+    }
+
+    .tiktok-icon {
+      font-size: 26px;
+      color: #69C9D0;
+      filter: drop-shadow(0 0 6px #ff0050);
+    }
+
+    footer p {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 10px;
+    }
+
+    /* Opsionale: për ta lënë pak hapësirë mbi footer kur ka përmbajtje */
+    body::after {
+      content: "";
+      display: block;
+      height: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="fashion-shop">
+    <h2 style="color: #000000;">Online-Shop für Kleidung</h2>
+    <p style="color: #000000;"><b>Entdecke die neuesten Modetrends und kaufe stilvolle Kleidung online!</b></p>
+  </section>
+
+  <main>
+    <section id="Produkte" class="section">
+      <h2>Unsere Produkte</h2>
+
+      <!-- Produktet ekzistuese -->
+      <div class="produkt">
+        <img src="https://i.postimg.cc/9Mt1JSg4/Screenshot-2025-10-26-161121.png" alt="Produkt 1">
+        <h3>40 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/nz42L5vV/Screenshot-2025-10-26-143940.png" alt="Produkt 2">
+        <h3>100 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/6pCyFXKc/Screenshot-2025-10-26-160911.png" alt="Produkt 3">
+        <h3>40 CHF</h3>
+      </div>
+
+      <!-- Produktet e reja -->
+      <div class="produkt">
+        <img src="https://i.postimg.cc/sg5GWwns/Screenshot-2025-11-01-210345.png" alt="Produkt 4">
+        <h3>50 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/FFjKD7yC/Screenshot-2025-11-03-224658.png" alt="Produkt 5">
+        <h3>60 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/rwpFVjvS/Screenshot-2025-11-03-224706.png" alt="Produkt 6">
+        <h3>45 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/ZR6J7Md5/Screenshot-2025-11-03-224720.png" alt="Produkt 7">
+        <h3>55 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/BZNrS3sz/Screenshot-2025-11-03-224745.png" alt="Produkt 8">
+        <h3>70 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/rmMHTnHz/Screenshot-2025-11-03-224818.png" alt="Produkt 9">
+        <h3>65 CHF</h3>
+      </div>
+
+      <div class="produkt">
+        <img src="https://i.postimg.cc/DzdCxQwd/Screenshot-2025-11-03-224838.png" alt="Produkt 10">
+        <h3>80 CHF</h3>
+      </div>
+      <div class="produkt">
+      <img src="https://i.postimg.cc/RZwkYvKG/Screenshot-2025-11-04-215625.png" alt="Produkt 11">
+      <h3>30 CHF</h3>
+      </div>
+       <div class="produkt">
+      <img src="https://i.postimg.cc/7Yr8nCTg/Screenshot-2025-11-04-215826.png" alt="Produkt 12">
+      <h3>30 CHF</h3>
+      </div>
+      <div class="produkt" style="height: 300px;">
+      <img src="https://i.postimg.cc/x8m733Hv/Screenshot-2025-11-13-232538.png" alt="Produkt 13">
+      <h3>50 CHF</h3>
+      </div>
+      <div class="produkt">
+      <h3>50 CHF</h3>
+      <img src="https://i.postimg.cc/rpvNNX9Q/Screenshot-2025-11-13-232913.png" alt="14">
+      <img src="https://i.postimg.cc/Zn9ZtNNp/Screenshot-2025-11-13-233554.png">
+      
+      </div>
+      <div class="produkt">
+      <h3>50 CHF</h3>
+      <img src="https://i.postimg.cc/28GpcTM4/Screenshot-2025-11-13-233928.png" alt="15">
+      <img src="https://i.postimg.cc/595Dyn4t/Screenshot-2025-11-13-234017.png">
+      </div>
+    </section>
+  </main>
+<footer>
+    <a class="tiktok-link" href="https://www.tiktok.com/@best.swiss.seller" target="_blank">
+      <i class="fab fa-tiktok tiktok-icon"></i>
+      Folge <strong>@best.swiss.seller</strong> auf TikTok
+    </a>
+    <p>&copy; 2025 Best Swiss Seller. Alle Rechte vorbehalten.</p>
+    <p>Telefonnumer:+41 78 209 44 10</p>
+    <p>Adresse:8212 Neuhasen am Rheinfall</p>
+  </footer>
+<!-- 
+===========================================================
+  © 2025 Best Swiss Seller 
+  Diese Website ist urheberrechtlich geschützt. 
+  Jegliche Vervielfältigung, Kopie oder Nutzung 
+  des Inhalts ist ohne ausdrückliche Genehmigung verboten.
+===========================================================
+-->
+</body>
+</html>
+
